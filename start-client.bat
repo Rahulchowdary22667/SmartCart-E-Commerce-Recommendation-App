@@ -1,0 +1,9 @@
+@echo off
+SET PATH=%PATH%;C:\Program Files\nodejs
+echo Starting Frontend Client...
+cd client
+echo Installing dependencies if missing...
+call npm install
+echo Starting Vite Server...
+npm run dev
+pause
